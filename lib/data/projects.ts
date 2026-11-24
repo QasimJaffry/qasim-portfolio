@@ -127,9 +127,9 @@ export const projects: Project[] = [
     links: {},
     images: [
       "/images/projects/qubio/hero.jpg",
-      "/images/projects/qubio/detail-1.jpg",
-      "/images/projects/qubio/detail-2.jpg",
       "/images/projects/qubio/slide-1.jpg",
+      "/images/projects/qubio/slide-2.jpg",
+      "/images/projects/qubio/slide-3.jpg",
     ],
     year: "2023–2025",
   },
@@ -614,6 +614,10 @@ export const projects: Project[] = [
     },
     images: [
       "/images/projects/decidr/hero.jpg",
+      "/images/projects/decidr/slide-1.jpg",
+      "/images/projects/decidr/slide-2.jpg",
+      "/images/projects/decidr/slide-3.jpg",
+      "/images/projects/decidr/slide-4.jpg",
     ],
     year: "2026",
   },
